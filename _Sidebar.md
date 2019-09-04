@@ -1,6 +1,6 @@
 # Index
 
-1. [Usage]()
-2. [Kinetic Laws]()
-3. [Application Architecture]()
-4. [References](https://github.com/HelikarLab/ode-app/wiki/References-%F0%9F%93%9C)
+1. [Usage](https://github.com/HelikarLab/ode-app/wiki/Usage)
+2. [Kinetic Laws](https://github.com/HelikarLab/ode-app/wiki/Kinetic-Laws)
+3. [Application Architecture](https://github.com/HelikarLab/ode-app/wiki/Application-Architecture)
+4. [References](https://github.com/HelikarLab/ode-app/wiki/References)
