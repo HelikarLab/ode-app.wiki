@@ -77,6 +77,8 @@ Lets take the following reaction as an example:
 Enzyme + Substrate <==> Intermediate (E + S) <==> Product + Enzyme
 ```
 
+The formula for the above would be:
+
 ![Michaelis-Menten Reversible Formula](https://i.imgur.com/nYWKjaH.png)
 
 - [Substrate] is concentration of the Substrate
