@@ -1,6 +1,6 @@
 ## Repository Structure 📚
 
-Please use the following repository structure as reference to understand the application architecture more well.
+Please use the following repository structure as reference to understand the application architecture better.
 
 ```
  |- client              -> Contains the code of the react client
@@ -113,7 +113,7 @@ The simulation tab can be further divided into 4 panel:
 
 ### `parse.py`
 
-This python script that takes in a SBML file as an argument, parses it using [python-libsbml](http://sbml.org/Software/libSBML/5.18.0/docs/python-api/index.html) and converts the underlying model to a frontend readable JSON object and returns it.
+This python script takes in a SBML file as an argument, parses it using [python-libsbml](http://sbml.org/Software/libSBML/5.18.0/docs/python-api/index.html) and converts the underlying model to a frontend readable JSON object and then returns it.
 
 ### `simulation.py`
 
