@@ -20,7 +20,7 @@ Please use the following repository structure as reference to understand the app
  |- cypress             -> Contains all the tests for the project
  |- docker-compose.yml  -> Docker Compose files that runs the application using docker
  |- package.json        -> The main package.json governing the yarn workspaces
- |- README.md           -> The main documentation file. Also this file :)
+ |- README.md           -> Basic README with getting started instructions
 ```
 
 ## Architecture Diagram ⚡
