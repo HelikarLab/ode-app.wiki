@@ -18,7 +18,6 @@ Please use the following repository structure as reference to understand the app
         |- lib          -> Custom stimator library wheel package
     |- scripts          -> Utility scripts
  |- cypress             -> Contains all the tests for the project
- |- docs                -> Contains all documentation files
  |- docker-compose.yml  -> Docker Compose files that runs the application using docker
  |- package.json        -> The main package.json governing the yarn workspaces
  |- README.md           -> The main documentation file. Also this file :)
