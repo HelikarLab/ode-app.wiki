@@ -1,5 +1,7 @@
 Welcome to the ode-app wiki!
 
+For a live version of the app please visit: http://kinode.herokuapp.com/
+
 For development related documentation, please read the README of https://github.com/HelikarLab/ode-app.
 
 # Index
