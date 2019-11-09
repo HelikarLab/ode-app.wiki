@@ -1,7 +1,5 @@
 Welcome to the ode-app wiki!
 
-You can visit the live version of the ode-app at http://134.209.96.118:5000/#/ !
-
 For development related documentation, please read the README of https://github.com/HelikarLab/ode-app.
 
 # Index
