@@ -1,4 +1,4 @@
-Please visit http://134.209.96.118:5000/#/ to use the application.
+Please visit http://kinode.herokuapp.com/ to use the application.
 
 ## General functions
 
@@ -28,7 +28,7 @@ Drag and zoom on the graph panel. You can also switch the compartments to displa
 - Red Circles -> Reaction Nodes
 - Green line -> Reactant Edge
 - Yellow line -> Product Edge
-- Dotted line - Reversible reactions
+- Dotted line -> Reversible reactions
 
 ![Graph Demo](https://i.imgur.com/mjFPrKi.gif)
 
